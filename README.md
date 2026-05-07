@@ -172,6 +172,3 @@ For questions or support, please contact the development team.
 
 This project is developed for educational and humanitarian purposes.
 
----
-
-**Made with ❤️ to help reunite families**
